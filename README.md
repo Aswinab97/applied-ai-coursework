@@ -17,3 +17,19 @@ This repo is **not a portfolio** — it’s a structured archive of my learning 
 
 ## 📁 Folder Structure
 
+
+
+Each folder contains notebooks and practice exercises from the course.
+
+---
+
+## 🔗 Related Repositories (Portfolio Projects)
+
+For polished, portfolio-ready projects, see:
+
+- Diabetes ML Prediction → *(add link later)*  
+- Toronto ER Wait Time Analysis → *(add link later)*  
+- Portfolio Website → https://aswinab97.github.io/aswin-portfolio/
+
+---
+
